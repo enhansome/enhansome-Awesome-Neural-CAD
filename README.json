@@ -275,7 +275,7 @@
             "open_issues": 1,
             "owner": "SadilKhan",
             "repo": "Text2CAD",
-            "stars": 500,
+            "stars": 501,
             "topics": [
               "3d",
               "3d-reconstruction",
@@ -310,7 +310,7 @@
             "open_issues": 21,
             "owner": "samxuxiang",
             "repo": "BrepGen",
-            "stars": 429,
+            "stars": 430,
             "topics": []
           },
           "first_seen": "2026-08-28T14:17:31.435Z"
@@ -415,7 +415,7 @@
             "open_issues": 4,
             "owner": "samxuxiang",
             "repo": "hnc-cad",
-            "stars": 156,
+            "stars": 157,
             "topics": [
               "3d",
               "autocomplete",
@@ -704,7 +704,7 @@
             "open_issues": 8,
             "owner": "prs-eth",
             "repo": "point2cad",
-            "stars": 469,
+            "stars": 470,
             "topics": []
           },
           "first_seen": "2026-08-28T14:17:31.435Z"
@@ -1186,7 +1186,7 @@
             "open_issues": 145,
             "owner": "tensorflow",
             "repo": "graphics",
-            "stars": 2782,
+            "stars": 2783,
             "topics": []
           },
           "first_seen": "2026-08-28T14:17:31.435Z"
@@ -2032,7 +2032,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T10:12:45.204Z",
+    "last_updated": "2026-11-30T11:27:18.792Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Neural Computer-Aided Design (CAD) papers.",
