@@ -310,7 +310,7 @@
             "open_issues": 21,
             "owner": "samxuxiang",
             "repo": "BrepGen",
-            "stars": 430,
+            "stars": 431,
             "topics": []
           },
           "first_seen": "2026-08-28T14:17:31.435Z"
@@ -566,7 +566,7 @@
             "open_issues": 34,
             "owner": "alexandre01",
             "repo": "deepsvg",
-            "stars": 1168,
+            "stars": 1169,
             "topics": [
               "autoencoder",
               "deep-learning",
@@ -677,7 +677,7 @@
             "open_issues": 0,
             "owner": "filaPro",
             "repo": "cad-recode",
-            "stars": 282,
+            "stars": 284,
             "topics": [
               "cad",
               "cadquery",
@@ -704,7 +704,7 @@
             "open_issues": 8,
             "owner": "prs-eth",
             "repo": "point2cad",
-            "stars": 470,
+            "stars": 471,
             "topics": []
           },
           "first_seen": "2026-08-28T14:17:31.435Z"
@@ -815,7 +815,7 @@
             "open_issues": 4,
             "owner": "BunnySoCrazy",
             "repo": "SECAD-Net",
-            "stars": 68,
+            "stars": 69,
             "topics": []
           },
           "first_seen": "2026-08-28T14:17:31.435Z"
@@ -1182,8 +1182,8 @@
             "id": 164626274,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T15:33:29Z",
-            "open_issues": 145,
+            "last_commit": "2026-11-30T16:52:38Z",
+            "open_issues": 146,
             "owner": "tensorflow",
             "repo": "graphics",
             "stars": 2783,
@@ -1760,7 +1760,7 @@
             "open_issues": 3,
             "owner": "google-research",
             "repo": "cad-estate",
-            "stars": 129,
+            "stars": 130,
             "topics": []
           },
           "first_seen": "2026-08-28T14:17:31.435Z"
@@ -1902,7 +1902,7 @@
             "open_issues": 5,
             "owner": "ghadinehme",
             "repo": "VideoCAD",
-            "stars": 233,
+            "stars": 234,
             "topics": [
               "behavior-cloning",
               "cad",
@@ -2032,7 +2032,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T11:27:18.792Z",
+    "last_updated": "2026-12-01T19:05:03.208Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Neural Computer-Aided Design (CAD) papers.",
@@ -2044,7 +2044,7 @@
       "open_issues": 0,
       "owner": "BunnySoCrazy",
       "repo": "Awesome-Neural-CAD",
-      "stars": 210,
+      "stars": 211,
       "topics": [
         "3d-models",
         "aigc",
